@@ -15,6 +15,12 @@ Steps to write a simple HX dapp website
 
 or you can refer to this link: [https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html](https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html). The simple todolist dapp url is: [https://hcashorg.github.io/hxPayment.js/examples/todolist_dapp.html](https://hcashorg.github.io/hxPayment.js/examples/todolist_dapp.html)
 
+* install Hx exntension wallet to your Chrome/Opera browser.
+
+```
+build HxExtensionWallet from https://github.com/HcashOrg/hxWebWalletExtension and install it your browser in developer mode
+```
+
 * write a HX smart contract for your hx dapp
 
 You can use Lua/glua/Java/Kotlin/C# language to write HX contract, and this is a simple TODO list contract on HX chain: [https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist.lua](https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist.lua)
