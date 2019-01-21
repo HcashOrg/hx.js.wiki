@@ -13,7 +13,7 @@ Steps to write a simple HX dapp website
 
 ```
 
-or you can refer to this link: [https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html](https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html)
+or you can refer to this link: [https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html](https://github.com/HcashOrg/hxPayment.js/blob/master/examples/todolist_dapp.html). The simple todolist dapp url is: [https://hcashorg.github.io/hxPayment.js/examples/todolist_dapp.html](https://hcashorg.github.io/hxPayment.js/examples/todolist_dapp.html)
 
 * write a HX smart contract for your hx dapp
 
